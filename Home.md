@@ -71,6 +71,8 @@
 
 ### 文档规划
 
+会议记录：[第一次小组会议：初步任务分工](https://github.com/LorenzoTang/group_mini_project/wiki/Meeting-01)。
+
 以下是建议逐步建立的文档内容，目前不代表已有对应独立 Wiki 页面。页面创建后，可在此表中补充链接。
 
 | 文档主题 | 应记录的内容 |
@@ -160,6 +162,8 @@ Dependency versions, build commands, and execution steps will be added to the [G
 <a id="en-docs"></a>
 
 ### Documentation Plan
+
+Meeting notes: [Meeting 01: Initial Task Allocation](https://github.com/LorenzoTang/group_mini_project/wiki/Meeting-01).
 
 The following topics are proposed for incremental documentation. They do not imply that separate Wiki pages already exist. Add links to this table as pages are created.
 
